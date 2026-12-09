@@ -31,3 +31,4 @@ output "non_phi_service_account_emails" {
     if local.applications[k].data_class != "phi"
   }
 }
+# updated on 2026-12-09
